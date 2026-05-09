@@ -187,7 +187,7 @@
             </div>
           </div>
 
-          <div class="hidden lg:flex justify-center items-center relative reveal-scale">
+          <div class="flex order-first lg:order-last mb-12 lg:mb-0 justify-center items-center relative reveal-scale w-full">
             <!-- Profile Image -->
             <div class="relative w-[320px] h-[320px] md:w-[400px] md:h-[400px] flex items-center justify-center">
               <!-- Decorative background circles -->
@@ -206,7 +206,7 @@
                   class="absolute inset-0 bg-gradient-to-tr from-cyan-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20">
                 </div>
                 <img src="Amashi.jpeg" alt="Amashi Chandrasiri"
-                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
               </div>
 
               <!-- Floating elements -->
@@ -283,6 +283,12 @@
                 class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 to-blue-600/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
               </div>
               <div class="relative z-10 space-y-6">
+                <!-- Profile Image added to About -->
+                <div class="flex justify-center mb-2">
+                  <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-2 border-cyan-500/30 shadow-[0_0_20px_rgba(34,211,238,0.15)]">
+                    <img src="Amashi.jpeg" alt="Amashi Chandrasiri" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                  </div>
+                </div>
                 <div>
                   <h3 class="text-xl font-display font-bold text-white mb-2">Current Role</h3>
                   <p class="text-cyan-400 font-medium">IT Executive @ Agrovista Group</p>
